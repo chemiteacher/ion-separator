@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#f0f7ff">
   <title>ION SEPARATOR — 大学受験・無機化学バーチャル実験室</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,29 +14,29 @@
    ========================================================================== */
 
 :root {
-  --bg-deep: #090e1a;
-  --bg-panel: #111827;
-  --bg-panel-alt: #162033;
-  --border-subtle: rgba(148, 163, 184, 0.16);
-  --border-bright: rgba(186, 230, 253, 0.34);
-  --accent-cyan: #38bdf8;
-  --accent-emerald: #10b981;
-  --accent-amber: #f59e0b;
-  --accent-rose: #f43f5e;
-  --text-main: #f1f5f9;
-  --text-muted: #94a3b8;
+  --bg-deep: #eef4fb;
+  --bg-panel: #ffffff;
+  --bg-panel-alt: #f1f6fc;
+  --border-subtle: rgba(148, 163, 184, 0.36);
+  --border-bright: rgba(14, 165, 233, 0.48);
+  --accent-cyan: #0284c7;
+  --accent-emerald: #059669;
+  --accent-amber: #d97706;
+  --accent-rose: #e11d48;
+  --text-main: #0f172a;
+  --text-muted: #475569;
 
   /* Lab Notebook Paper Theme */
-  --paper-bg: #faf7f0;
-  --paper-line: rgba(148, 163, 184, 0.22);
+  --paper-bg: #fffdf8;
+  --paper-line: rgba(148, 163, 184, 0.24);
   --paper-margin: rgba(239, 68, 68, 0.28);
-  --paper-ink: #1e293b;
+  --paper-ink: #0f172a;
   --paper-ink-muted: #64748b;
 
-  /* Wood / Stainless Rack */
-  --wood-light: #9a6b43;
-  --wood-mid: #744c2c;
-  --wood-dark: #4b2f1a;
+  /* Natural Birch / Maple Wood Rack */
+  --wood-light: #e2b887;
+  --wood-mid: #c6925b;
+  --wood-dark: #9c6b3b;
 }
 
 * {
@@ -4714,6 +4715,688 @@ body.is-portrait .hud-ion-chip {
   padding: 1px 6px;
 }
 
+/* ==========================================================================
+   14. Bright Sunlit Modern Science Lab Theme (Clean, Airy & High-Contrast)
+   ========================================================================== */
+
+body {
+  background: #e2ecf7;
+  color: #0f172a;
+}
+
+.viewport-stage {
+  background: var(--bg-deep);
+  box-shadow: 0 12px 48px rgba(15, 40, 80, 0.14);
+}
+
+/* --- Bright Title Screen --- */
+.title-screen {
+  background: radial-gradient(ellipse at 50% 20%, #ffffff 0%, #e0f2fe 52%, #dbeafe 100%);
+}
+
+.title-hex-grid {
+  background-image:
+    radial-gradient(rgba(2, 132, 199, 0.16) 1px, transparent 1px),
+    linear-gradient(rgba(59, 130, 246, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.06) 1px, transparent 1px);
+}
+
+.title-glow-orb.orb-1 { background: rgba(56, 189, 248, 0.28); }
+.title-glow-orb.orb-2 { background: rgba(167, 139, 250, 0.24); }
+
+.title-hero-card {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1.5px solid rgba(14, 165, 233, 0.28);
+  box-shadow:
+    0 20px 56px rgba(15, 40, 80, 0.12),
+    inset 0 1px 0 #ffffff;
+}
+
+.title-kicker {
+  color: #0369a1;
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+}
+
+.title-logo {
+  background: linear-gradient(120deg, #0f172a 0%, #0284c7 42%, #4f46e5 74%, #059669 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: none;
+}
+
+.title-subtitle-jp { color: #334155; }
+.title-tagline { color: #475569; }
+
+.ion-chip {
+  background: #f8fafc;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.ion-chip.c-silver { color: #334155; background: #f1f5f9; border-color: #cbd5e1; }
+.ion-chip.c-blue   { color: #0369a1; background: #e0f2fe; border-color: #7dd3fc; }
+.ion-chip.c-amber  { color: #b45309; background: #fef3c7; border-color: #fcd34d; }
+.ion-chip.c-lime   { color: #3f6212; background: #ecfccb; border-color: #bef264; }
+.ion-chip.c-violet { color: #6d28d9; background: #f3e8ff; border-color: #d8b4fe; }
+.ion-chip.c-orange { color: #c2410c; background: #ffedd5; border-color: #fdba74; }
+
+.title-prog-badge {
+  background: rgba(255, 255, 255, 0.26);
+  border-color: rgba(255, 255, 255, 0.65);
+  color: #fef08a;
+}
+
+.title-ghost-btn {
+  background: #ffffff;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.title-ghost-btn:hover {
+  background: #e0f2fe;
+  border-color: #38bdf8;
+  color: #0369a1;
+}
+
+/* --- Bright Header & Navigation --- */
+.lab-header {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f7fe 100%);
+  border-bottom: 1px solid #cbd5e1;
+  box-shadow: 0 2px 10px rgba(15, 40, 80, 0.05);
+}
+
+.brand-icon { color: #0284c7; }
+.brand-title { color: #0f172a; }
+.brand-sub { color: #0284c7; }
+
+.stage-select {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1.5px solid #93c5fd;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.mission-free-tag {
+  color: #0369a1;
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+}
+
+.blind-tag {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.target-pill {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+}
+.target-pill.done {
+  background: #d1fae5;
+  border-color: #10b981;
+  color: #065f46;
+  box-shadow: 0 1px 6px rgba(16, 185, 129, 0.2);
+}
+
+.header-btn {
+  background: #ffffff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+.header-btn:hover {
+  background: #f0f9ff;
+  border-color: #38bdf8;
+  color: #0369a1;
+}
+.header-btn.ref-btn    { background: #f5f3ff; border-color: #c4b5fd; color: #5b21b6; }
+.header-btn.ref-btn:hover { background: #ede9fe; }
+.header-btn.tut-btn    { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+.header-btn.tut-btn:hover { background: #d1fae5; }
+.header-btn.hint-btn   { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+.header-btn.hint-btn:hover { background: #fef3c7; }
+.header-btn.accent-btn { background: #e0f2fe; border-color: #7dd3fc; color: #0369a1; }
+.header-btn.accent-btn:hover { background: #bae6fd; }
+
+/* --- Bright Reagent Shelf --- */
+.reagent-shelf-panel {
+  background: linear-gradient(180deg, #f8fbff 0%, #edf4fc 100%);
+  border-right: 1px solid #cbd5e1;
+}
+
+.shelf-title { color: #0f172a; }
+.shelf-hint  { color: #0284c7; }
+
+.reagent-filter-bar {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+  color: #0369a1;
+}
+
+.shelf-tabs {
+  background: #e2ecf7;
+  border-color: #cbd5e1;
+}
+.shelf-tab { color: #475569; }
+.shelf-tab.active {
+  background: #ffffff;
+  color: #0284c7;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+}
+
+.shelf-ledge {
+  background: linear-gradient(180deg, #e2b887 0%, #c6925b 100%);
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.reagent-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.reagent-btn:hover {
+  background: #f0f9ff;
+  border-color: #38bdf8;
+  box-shadow: 0 6px 14px rgba(2, 132, 199, 0.14);
+}
+.reagent-btn.active-tool {
+  background: #e0f2fe;
+  border-color: #0284c7;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.25);
+}
+
+.bottle-svg {
+  filter: drop-shadow(0 3px 5px rgba(15, 40, 80, 0.14));
+}
+
+.reagent-formula { color: #1e293b; }
+
+.excess-tag.excess-trigger {
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  color: #b45309;
+}
+.excess-tag.excess-trigger:hover {
+  background: #fde68a;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.35);
+}
+
+/* --- Bright Main Lab Stage & HUD --- */
+.main-stage-column {
+  background: radial-gradient(circle at 50% 35%, #eaf3fc 0%, #d4e4f7 82%);
+}
+
+.lab-wall-tiles {
+  background-image:
+    linear-gradient(rgba(30, 64, 175, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 64, 175, 0.055) 1px, transparent 1px);
+}
+
+.active-tube-badge {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid rgba(14, 165, 233, 0.42);
+  box-shadow: 0 6px 18px rgba(15, 40, 80, 0.10);
+}
+
+.tube-id-pill {
+  color: #ffffff;
+  background: #0284c7;
+}
+
+.tube-name { color: #0f172a; }
+.tube-state-line { color: #0369a1; font-weight: 600; }
+.hud-ion-lbl { color: #475569; }
+.hud-ion-chip {
+  color: #0369a1;
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+}
+.hud-ion-chip.h2s-chip {
+  color: #3f6212;
+  background: #ecfccb;
+  border-color: #84cc16;
+}
+.hud-ion-chip.empty-chip,
+.hud-ion-chip.blind-chip {
+  color: #475569;
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.stage-action-btn {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #94a3b8;
+  color: #1e293b;
+  box-shadow: 0 2px 8px rgba(15, 40, 80, 0.08);
+}
+.stage-action-btn:hover:not(:disabled) {
+  background: #ffffff;
+  border-color: #0284c7;
+  color: #0284c7;
+}
+.stage-action-btn.primary {
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  border-color: #0284c7;
+  color: #ffffff;
+}
+.stage-action-btn.primary:hover:not(:disabled) {
+  color: #ffffff;
+  filter: brightness(1.08);
+}
+.stage-action-btn.active-heat {
+  background: linear-gradient(135deg, #f97316, #dc2626);
+  border-color: #ef4444;
+  color: #ffffff;
+}
+
+.unlabeled-mix-bar {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: #38bdf8;
+  box-shadow: 0 8px 22px rgba(15, 40, 80, 0.12);
+}
+.mix-bar-title { color: #0369a1; }
+.mix-select {
+  background: #f8fafc;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+.reaction-banner {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1.5px solid #38bdf8;
+  box-shadow: 0 10px 28px rgba(15, 40, 80, 0.16);
+}
+.reaction-badge { color: #0284c7; }
+.reaction-text  { color: #0f172a; }
+.reaction-eq    { color: #0369a1; font-weight: 600; }
+
+.dose-meter {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: #7dd3fc;
+  color: #0f172a;
+  box-shadow: 0 6px 18px rgba(15, 40, 80, 0.12);
+}
+.dose-bar-track { background: #e2e8f0; }
+.dose-bar-marker { background: #475569; }
+
+.stage-bottom-hint {
+  color: #475569;
+  font-weight: 500;
+}
+
+/* --- Bright Wooden Test Tube Rack --- */
+.rack-section {
+  background: linear-gradient(180deg, #f1f6fc 0%, #e5eef9 100%);
+  border-top: 1px solid #cbd5e1;
+}
+.legend-dot.precip { background: #ffffff; border: 1px solid #64748b; }
+.rack-rail-front {
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+.rack-base {
+  background: linear-gradient(180deg, var(--wood-mid), var(--wood-dark));
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.18);
+}
+.rack-tube-label {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+}
+.rack-tube-btn.active .rack-tube-label {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+
+.notebook-panel {
+  border-left: 1px solid #cbd5e1;
+  box-shadow: -4px 0 16px rgba(15, 40, 80, 0.06);
+}
+
+/* --- Bright Tutorial Cards (Professor Guided) --- */
+.tutorial-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 2px solid #10b981;
+  box-shadow: 0 14px 36px rgba(15, 40, 80, 0.18);
+  width: min(370px, 92%);
+}
+.tut-body-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.tut-copy {
+  flex: 1;
+  min-width: 0;
+}
+.tut-progress-track { background: #e2e8f0; }
+.tut-close-btn { color: #64748b; }
+.tut-close-btn:hover { color: #0f172a; }
+.tut-title { color: #0f172a; }
+.tut-text  { color: #334155; }
+
+.mode-tut-box {
+  background: #ecfdf5;
+  border: 1.5px solid #34d399;
+}
+.mode-tut-head { color: #065f46; }
+.mode-tut-text { color: #1e293b; }
+.prof-name-pill {
+  color: #ffffff;
+  background: #0284c7;
+  border-color: #0369a1;
+}
+
+/* --- Bright Modals, Q&A Drill, Balancer & Classifier --- */
+.modal-backdrop {
+  background: rgba(15, 23, 42, 0.38);
+  backdrop-filter: blur(5px);
+}
+
+.modal-card {
+  background: #ffffff;
+  border: 1.5px solid #bae6fd;
+  color: #0f172a;
+  box-shadow: 0 24px 60px rgba(15, 40, 80, 0.20);
+}
+.modal-card h2 { color: #0f172a; }
+.modal-sub     { color: #475569; }
+
+.modal-ribbon { color: #065f46; background: #d1fae5; border-color: #6ee7b7; }
+.ref-ribbon   { color: #5b21b6; background: #ede9fe; border-color: #c4b5fd; }
+.bal-ribbon   { color: #065f46; background: #d1fae5; border-color: #6ee7b7; }
+.cls-ribbon   { color: #9a3412; background: #ffedd5; border-color: #fdba74; }
+.hint-ribbon  { color: #92400e; background: #fef3c7; border-color: #fcd34d; }
+
+.mini-tut-btn {
+  background: #ecfdf5;
+  color: #065f46;
+  border-color: #6ee7b7;
+}
+.mini-tut-btn:hover { background: #d1fae5; }
+
+.mini-home-btn, .ref-close {
+  background: #f8fafc;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+.mini-home-btn:hover { background: #e0f2fe; border-color: #38bdf8; color: #0369a1; }
+
+.modal-btn.secondary {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+.modal-btn.secondary:hover { background: #e2e8f0; }
+
+/* Hint, Import, Builder, Clear Modals */
+.summary-row, .welcome-item, .unlabeled-row {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+.summary-row span { color: #059669; }
+.unlabeled-letter { color: #0284c7; }
+.unlabeled-select, .import-textarea, .share-url-input {
+  background: #f8fafc;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+.import-preview-box { background: #f8fafc; border-color: #cbd5e1; }
+.import-preview-text, .ext-row, .modal-checkbox-row { color: #1e293b; }
+mark.hl-ion     { background: #bae6fd; color: #0c4a6e; }
+mark.hl-reagent { background: #fef08a; color: #713f12; }
+.builder-section-label { color: #0284c7; }
+.picker-item { background: #f8fafc; border-color: #cbd5e1; }
+.picker-item:has(input:checked) { background: #e0f2fe; border-color: #0284c7; }
+.picker-formula { color: #0f172a; }
+.picker-name    { color: #64748b; }
+.blind-feedback { background: #ffe4e6; border-color: #fb7185; color: #9f1239; }
+
+.hint-status-bar { background: #e0f2fe; border-color: #7dd3fc; color: #0c4a6e; }
+.hint-tabs { background: #f1f5f9; border-color: #cbd5e1; }
+.hint-tab { color: #475569; }
+.hint-tab.active { background: #ffffff; color: #0284c7; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08); }
+.ref-tab.active  { background: #6d28d9; color: #ffffff; }
+.cls-tab.active  { background: #ea580c; color: #ffffff; }
+
+.hint-level-box, .cheat-card {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+.hint-lv-head, .hint-lv-text, .color-chip { color: #1e293b; }
+.hint-lv-badge { background: #e0f2fe; color: #0369a1; }
+.lv2 .hint-lv-badge { background: #fef3c7; color: #b45309; }
+.lv3 .hint-lv-badge { background: #d1fae5; color: #065f46; }
+.hint-reveal-btn { background: #ffffff; color: #334155; border-color: #cbd5e1; }
+.hint-reveal-btn:hover { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+.hint-step-item { background: #ffffff; border: 1px solid #e2e8f0; color: #1e293b; }
+.cheat-card h4 { color: #0284c7; }
+.cheat-card ul { color: #334155; }
+.color-chip i { border-color: rgba(15, 23, 42, 0.25); }
+
+/* Reference Table & Q&A Drill */
+.filter-chip {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+.filter-chip:hover { background: #e2e8f0; }
+.filter-chip.active {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+
+.ref-table-wrap { background: #ffffff; border-color: #cbd5e1; }
+.ref-table th {
+  background: #f1f5f9;
+  color: #0369a1;
+  border-bottom-color: #cbd5e1;
+}
+.ref-table td {
+  color: #1e293b;
+  border-bottom-color: #e2e8f0;
+}
+.ref-table tr:hover td { background: #f0f9ff; }
+.col-ion strong { color: #0f172a; }
+.col-ion small  { color: #64748b; }
+.col-confirm    { color: #0369a1; }
+
+.quiz-box, .bal-arena, .cls-setup-view, .cls-phase-box {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+.quiz-stats { color: #475569; }
+.quiz-stats strong { color: #0f172a; }
+.quiz-streak { color: #d97706; }
+.quiz-question {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #0284c7;
+}
+.quiz-choice-btn {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+.quiz-choice-btn:hover { background: #f0f9ff; border-color: #38bdf8; }
+.quiz-choice-btn.correct { background: #d1fae5; border-color: #10b981; color: #064e3b; }
+.quiz-choice-btn.wrong   { background: #ffe4e6; border-color: #f43f5e; color: #881337; }
+.choice-num { background: #e0f2fe; color: #0369a1; }
+
+.quiz-feedback.ok { background: #ecfdf5; border-color: #34d399; color: #065f46; }
+.quiz-feedback.ng { background: #fff1f2; border-color: #fb7185; color: #9f1239; }
+
+/* Equation Balancer */
+.bal-lvl.basic    { background: #e0f2fe; color: #0369a1; }
+.bal-lvl.standard { background: #fef3c7; color: #b45309; }
+.bal-lvl.hard     { background: #ffe4e6; color: #be123c; }
+.bal-eq-title { color: #0f172a; }
+.bal-equation-wrap {
+  background: #ffffff;
+  border-color: #bae6fd;
+}
+.eq-op    { color: #64748b; }
+.eq-arrow { color: #0284c7; }
+.eq-term {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+.coeff-num { color: #64748b; }
+.coeff-num.changed { color: #0284c7; }
+.eq-formula { color: #0f172a; }
+.coeff-btn {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+.coeff-btn:hover { background: #e0f2fe; border-color: #38bdf8; color: #0369a1; }
+.bal-atom-label { color: #475569; }
+.atom-chip.ok   { background: #d1fae5; border-color: #34d399; color: #065f46; }
+.atom-chip.diff { background: #ffe4e6; border-color: #fb7185; color: #9f1239; }
+.bal-hint-text  { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+
+/* Substance Classifier ("博士の試薬棚") */
+.cls-setup-label { color: #0284c7; }
+.cls-slim-hud {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+.cls-prog-pill  { background: #e0f2fe; color: #0369a1; }
+.cls-hearts     { color: #e11d48; }
+.cls-score-mini { color: #0f172a; }
+.cls-combo-mini { color: #d97706; }
+
+.cls-phase-pill {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #64748b;
+}
+.cls-phase-pill.active { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+.cls-phase-pill.done   { background: #d1fae5; border-color: #10b981; color: #065f46; }
+
+.cls-prof-box, .cls-prof-card {
+  background: #fffbeb;
+  border-color: #fcd34d;
+}
+.cls-prof-prompt { color: #0f172a; }
+.prof-tag { color: #92400e; background: #fef3c7; border-color: #f59e0b; }
+
+.cls-bm-btn {
+  background: #ffffff;
+  color: #475569;
+  border-color: #cbd5e1;
+}
+.cls-bm-btn.active {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.cls-wood-shelf {
+  background: linear-gradient(180deg, #f8fbff 0%, #eef5fc 100%);
+  border-color: #cbd5e1;
+}
+.cls-shelf-bottle-btn {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+.cls-shelf-bottle-btn:hover {
+  background: #f0f9ff;
+  border-color: #38bdf8;
+}
+.cls-shelf-bottle-btn.correct { background: #d1fae5; border-color: #10b981; }
+.cls-shelf-bottle-btn.wrong   { background: #ffe4e6; border-color: #f43f5e; }
+.cls-b-num { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+.cls-shelf-svg { filter: drop-shadow(0 4px 8px rgba(15, 40, 80, 0.14)); }
+.cls-b-formula { color: #0f172a; }
+
+.cls-b-container.clear_glass  { background: #e0f2fe; color: #0369a1; }
+.cls-b-container.amber_glass  { background: #fef3c7; color: #92400e; }
+.cls-b-container.polyethylene { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+.cls-b-container.wide_jar     { background: #e2e8f0; color: #334155; }
+.cls-b-container.in_water     { background: #bae6fd; color: #0c4a6e; }
+.cls-b-container.in_oil       { background: #fef08a; color: #854d0e; }
+.cls-b-container.gas_jar      { background: #ede9fe; color: #5b21b6; }
+
+.cls-check-row {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+.cls-check-row:has(input:checked) { background: #f0f9ff; border-color: #0284c7; }
+.cls-check-row.chk-ok { background: #ecfdf5; border-color: #10b981; }
+.cls-check-row.chk-ng { background: #fff1f2; border-color: #f43f5e; }
+.chk-tag.ng { background: #e2e8f0; color: #475569; }
+
+.cls-react-formula {
+  background: #ffffff;
+  border-color: #bae6fd;
+  color: #0f172a;
+}
+.rx-slot { background: #f0f9ff; border-color: #0284c7; color: #0284c7; }
+.rx-slot.filled { background: #d1fae5; border-color: #10b981; color: #065f46; }
+.rx-tile-btn {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05);
+}
+.rx-tile-btn:hover { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+
+.cls-result-box h3 { color: #b45309; }
+
+.zukan-summary {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+  color: #0c4a6e;
+}
+.zukan-card {
+  background: #ffffff;
+  border-color: #cbd5e1;
+}
+.zukan-card.bookmarked { border-color: #f59e0b; background: #fffdf5; }
+.zukan-title { color: #0f172a; }
+.zukan-title small { color: #64748b; }
+.zukan-cat { background: #f1f5f9; color: #475569; }
+.zukan-bm  { color: #b45309; }
+.zukan-desc { color: #334155; }
+.zukan-eq   { background: #f0f9ff; color: #0369a1; }
+
+/* Portrait Action Menu Sheet */
+.pmenu-item {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+.pmenu-item:active {
+  background: #e0f2fe;
+  border-color: #0284c7;
+}
+
+/* Smooth Touch Scrolling on Reagent Shelf (Prevents Scroll Lock & Long-Press Callout) */
+.reagent-btn,
+.excess-tag.excess-trigger {
+  touch-action: pan-x pan-y;
+  -webkit-touch-callout: none;
+}
+
+body.is-portrait .shelf-scroll,
+body.is-portrait .reagent-grid,
+body.is-portrait .reagent-btn,
+body.is-portrait .excess-tag.excess-trigger {
+  touch-action: pan-x;
+}
+
 </style>
 </head>
 <body>
@@ -4739,7 +5422,7 @@ body.is-portrait .hud-ion-chip {
               <circle cx="42" cy="42" r="38" stroke="url(#emblemGrad)" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.65"/>
               <ellipse cx="42" cy="42" rx="34" ry="14" transform="rotate(-28 42 42)" stroke="#38bdf8" stroke-width="1.2" opacity="0.5"/>
               <ellipse cx="42" cy="42" rx="34" ry="14" transform="rotate(28 42 42)" stroke="#a855f7" stroke-width="1.2" opacity="0.5"/>
-              <path d="M34 16H50M36 16V33L25 58A6 6 0 0 0 30.5 66H53.5A6 6 0 0 0 59 58L48 33V16" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M34 16H50M36 16V33L25 58A6 6 0 0 0 30.5 66H53.5A6 6 0 0 0 59 58L48 33V16" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
               <path d="M29 52Q42 56 55 52L58 58A5 5 0 0 1 53.5 65H30.5A5 5 0 0 1 26 58Z" fill="url(#liqGrad)" opacity="0.9"/>
               <circle cx="38" cy="59" r="2.2" fill="#e0f2fe"/>
               <circle cx="47" cy="57" r="1.6" fill="#7dd3fc"/>
@@ -9351,10 +10034,10 @@ function renderClassifierBottleSVG(item) {
   if (c === 'polyethylene') {
     return `
       <svg class="cls-shelf-svg" viewBox="0 0 88 108" fill="none" aria-hidden="true">
-        <rect x="30" y="6" width="28" height="12" rx="3" fill="#0284c7" stroke="#7dd3fc" stroke-width="1.3"/>
+        <rect x="30" y="6" width="28" height="12" rx="3" fill="#0284c7" stroke="#0369a1" stroke-width="1.3"/>
         <path d="M32 18H56V26L68 38V94C68 99 64 102 58 102H30C24 102 20 99 20 94V38L32 26V18Z"
-              fill="#e2e8f0" fill-opacity="0.9" stroke="#f8fafc" stroke-width="1.8"/>
-        <path d="M23 62H65V93C65 97 62 99 58 99H30C26 99 23 97 23 93V62Z" fill="${col}" opacity="0.45"/>
+              fill="#f1f5f9" stroke="#64748b" stroke-width="1.8"/>
+        <path d="M23 62H65V93C65 97 62 99 58 99H30C26 99 23 97 23 93V62Z" fill="${col}" opacity="0.5"/>
         <rect x="26" y="46" width="36" height="24" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.1"/>
         <text x="44" y="62" text-anchor="middle" font-size="9" font-weight="800" fill="#0369a1" font-family="JetBrains Mono, monospace">PE</text>
       </svg>`;
@@ -9362,54 +10045,54 @@ function renderClassifierBottleSVG(item) {
 
   if (c === 'in_water' || c === 'in_oil') {
     const isOil = c === 'in_oil';
-    const fluidCol = isOil ? 'rgba(234,179,8,0.36)' : 'rgba(56,189,248,0.30)';
+    const fluidCol = isOil ? 'rgba(234,179,8,0.36)' : 'rgba(14,165,233,0.30)';
     return `
       <svg class="cls-shelf-svg" viewBox="0 0 88 108" fill="none" aria-hidden="true">
-        <rect x="24" y="8" width="40" height="11" rx="3" fill="#475569" stroke="#cbd5e1" stroke-width="1.2"/>
-        <rect x="16" y="20" width="56" height="82" rx="10" fill="rgba(226,242,255,0.12)" stroke="rgba(226,242,255,0.82)" stroke-width="1.8"/>
+        <rect x="24" y="8" width="40" height="11" rx="3" fill="#475569" stroke="#334155" stroke-width="1.3"/>
+        <rect x="16" y="20" width="56" height="82" rx="10" fill="rgba(30,58,95,0.10)" stroke="#475569" stroke-width="1.8"/>
         <path d="M18 42Q44 46 70 42V92C70 97 66 100 61 100H27C22 100 18 97 18 92V42Z" fill="${fluidCol}"/>
-        <path d="M18 42Q44 46 70 42" stroke="rgba(255,255,255,0.6)" stroke-width="1.4" fill="none"/>
+        <path d="M18 42Q44 46 70 42" stroke="rgba(255,255,255,0.85)" stroke-width="1.5" fill="none"/>
         ${isOil
-          ? `<polygon points="28,92 38,78 48,84 42,96" fill="${col}" stroke="#fff" stroke-width="1.1"/><polygon points="46,94 56,80 64,86 58,96" fill="${col}" stroke="#fff" stroke-width="1.1"/>`
+          ? `<polygon points="28,92 38,78 48,84 42,96" fill="${col}" stroke="#475569" stroke-width="1.1"/><polygon points="46,94 56,80 64,86 58,96" fill="${col}" stroke="#475569" stroke-width="1.1"/>`
           : `<rect x="28" y="76" width="12" height="19" rx="3" transform="rotate(-12 34 85)" fill="${col}" stroke="#ca8a04"/><rect x="44" y="78" width="12" height="18" rx="3" transform="rotate(14 50 86)" fill="${col}" stroke="#ca8a04"/>`}
-        <rect x="21" y="28" width="4" height="60" rx="2" fill="rgba(255,255,255,0.35)"/>
+        <rect x="21" y="28" width="4" height="60" rx="2" fill="rgba(255,255,255,0.65)"/>
       </svg>`;
   }
 
   if (c === 'gas_jar') {
     return `
       <svg class="cls-shelf-svg" viewBox="0 0 88 108" fill="none" aria-hidden="true">
-        <rect x="18" y="14" width="52" height="6" rx="2" fill="rgba(226,242,255,0.75)"/>
-        <rect x="22" y="20" width="44" height="82" rx="8" fill="rgba(226,242,255,0.10)" stroke="rgba(226,242,255,0.8)" stroke-width="1.8"/>
-        <rect x="25" y="24" width="38" height="74" rx="6" fill="${col}" opacity="0.22"/>
-        <circle cx="38" cy="52" r="6" fill="${col}" opacity="0.32"/>
-        <circle cx="52" cy="68" r="8" fill="${col}" opacity="0.26"/>
-        <rect x="26" y="28" width="4" height="62" rx="2" fill="rgba(255,255,255,0.4)"/>
+        <rect x="18" y="14" width="52" height="6" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+        <rect x="22" y="20" width="44" height="82" rx="8" fill="rgba(30,58,95,0.10)" stroke="#475569" stroke-width="1.8"/>
+        <rect x="25" y="24" width="38" height="74" rx="6" fill="${col}" opacity="0.34"/>
+        <circle cx="38" cy="52" r="6" fill="${col}" stroke="rgba(71,85,105,0.3)" opacity="0.5"/>
+        <circle cx="52" cy="68" r="8" fill="${col}" stroke="rgba(71,85,105,0.3)" opacity="0.42"/>
+        <rect x="26" y="28" width="4" height="62" rx="2" fill="rgba(255,255,255,0.68)"/>
       </svg>`;
   }
 
   if (c === 'wide_jar') {
     return `
       <svg class="cls-shelf-svg" viewBox="0 0 88 108" fill="none" aria-hidden="true">
-        <rect x="25" y="10" width="38" height="12" rx="3" fill="#334155" stroke="#94a3b8" stroke-width="1.3"/>
-        <rect x="18" y="24" width="52" height="78" rx="10" fill="rgba(226,242,255,0.10)" stroke="rgba(226,242,255,0.8)" stroke-width="1.8"/>
-        <path d="M20 74Q34 62 44 68Q54 60 68 74V92C68 97 64 100 59 100H29C24 100 20 97 20 92V74Z" fill="${col}" opacity="0.94"/>
-        <rect x="23" y="32" width="4.5" height="58" rx="2" fill="rgba(255,255,255,0.38)"/>
+        <rect x="25" y="10" width="38" height="12" rx="3" fill="#475569" stroke="#334155" stroke-width="1.3"/>
+        <rect x="18" y="24" width="52" height="78" rx="10" fill="rgba(30,58,95,0.12)" stroke="#475569" stroke-width="1.8"/>
+        <path d="M20 74Q34 62 44 68Q54 60 68 74V92C68 97 64 100 59 100H29C24 100 20 97 20 92V74Z" fill="${col}" stroke="rgba(71,85,105,0.38)" stroke-width="1" opacity="0.96"/>
+        <rect x="23" y="32" width="4.5" height="58" rx="2" fill="rgba(255,255,255,0.65)"/>
       </svg>`;
   }
 
   const isAmber = c === 'amber_glass';
-  const strokeCol = isAmber ? 'rgba(245,158,11,0.92)' : 'rgba(226,242,255,0.85)';
-  const bodyFill = isAmber ? 'rgba(146,64,14,0.92)' : 'rgba(220,238,255,0.12)';
+  const strokeCol = isAmber ? '#92400e' : '#475569';
+  const bodyFill = isAmber ? 'rgba(146,64,14,0.92)' : 'rgba(30,58,95,0.10)';
 
   return `
     <svg class="cls-shelf-svg" viewBox="0 0 88 108" fill="none" aria-hidden="true">
       <path d="M32 10C32 8 36 6 44 6C52 6 56 8 56 10L53 20H35L32 10Z"
-            fill="${isAmber ? '#78350f' : 'rgba(226,242,255,0.5)'}" stroke="${strokeCol}" stroke-width="1.4"/>
+            fill="${isAmber ? '#78350f' : '#cbd5e1'}" stroke="${strokeCol}" stroke-width="1.4"/>
       <path d="M34 20H54V28L67 40V93C67 98 63 102 57 102H31C25 102 21 98 21 93V40L34 28V20Z"
             fill="${bodyFill}" stroke="${strokeCol}" stroke-width="1.8"/>
-      <path d="M23 56Q44 60 65 56V93C65 97 62 100 57 100H31C26 100 23 97 23 93V56Z" fill="${col}" opacity="${isAmber ? '0.45' : '0.78'}"/>
-      <rect x="26" y="42" width="4.5" height="50" rx="2" fill="rgba(255,255,255,${isAmber ? '0.28' : '0.44'})"/>
+      <path d="M23 56Q44 60 65 56V93C65 97 62 100 57 100H31C26 100 23 97 23 93V56Z" fill="${col}" stroke="rgba(71,85,105,0.28)" stroke-width="0.8" opacity="${isAmber ? '0.5' : '0.84'}"/>
+      <rect x="26" y="42" width="4.5" height="50" rx="2" fill="rgba(255,255,255,${isAmber ? '0.35' : '0.68'})"/>
     </svg>`;
 }
 
@@ -9899,16 +10582,16 @@ class ClassifierGame {
  */
 
 const ORB_SPECIES = [
-  { label: 'Cu²⁺', color: '#38bdf8' },
-  { label: 'Ag⁺',  color: '#e2e8f0' },
-  { label: 'Fe³⁺', color: '#f59e0b' },
-  { label: 'K⁺',   color: '#c084fc' },
-  { label: 'Ba²⁺', color: '#a3e635' },
-  { label: 'Ca²⁺', color: '#fb923c' },
-  { label: 'Zn²⁺', color: '#7dd3fc' },
-  { label: 'Al³⁺', color: '#93c5fd' },
-  { label: 'Pb²⁺', color: '#cbd5e1' },
-  { label: 'Cr³⁺', color: '#818cf8' },
+  { label: 'Cu²⁺', color: '#0284c7' },
+  { label: 'Ag⁺',  color: '#64748b' },
+  { label: 'Fe³⁺', color: '#d97706' },
+  { label: 'K⁺',   color: '#9333ea' },
+  { label: 'Ba²⁺', color: '#16a34a' },
+  { label: 'Ca²⁺', color: '#ea580c' },
+  { label: 'Zn²⁺', color: '#0ea5e9' },
+  { label: 'Al³⁺', color: '#2563eb' },
+  { label: 'Pb²⁺', color: '#475569' },
+  { label: 'Cr³⁺', color: '#4f46e5' },
 ];
 
 class TitleScreenFX {
@@ -10019,8 +10702,8 @@ class TitleScreenFX {
       const rad = o.r * pulse;
 
       const grad = ctx.createRadialGradient(o.x, o.y, 1, o.x, o.y, rad * 2.4);
-      grad.addColorStop(0, o.color);
-      grad.addColorStop(0.4, `${o.color}55`);
+      grad.addColorStop(0, `${o.color}44`);
+      grad.addColorStop(0.5, `${o.color}22`);
       grad.addColorStop(1, `${o.color}00`);
       ctx.fillStyle = grad;
       ctx.beginPath();
@@ -10028,13 +10711,15 @@ class TitleScreenFX {
       ctx.fill();
 
       if (o.label) {
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.86)';
         ctx.strokeStyle = `${o.color}aa`;
-        ctx.lineWidth = 1.2;
+        ctx.lineWidth = 1.5;
         ctx.beginPath();
         ctx.arc(o.x, o.y, rad, 0, Math.PI * 2);
+        ctx.fill();
         ctx.stroke();
 
-        ctx.fillStyle = '#f8fafc';
+        ctx.fillStyle = o.color;
         ctx.font = '700 11px "JetBrains Mono", monospace';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
@@ -10975,31 +11660,31 @@ class LabStageRenderer {
   }
 
   _drawLabBenchBackdrop(ctx) {
-    const benchY = this.height * 0.82;
+    const benchY = this.height * (this.height > this.width ? 0.85 : 0.82);
     const grad = ctx.createLinearGradient(0, benchY, 0, this.height);
-    grad.addColorStop(0, 'rgba(30, 41, 59, 0.85)');
-    grad.addColorStop(0.12, 'rgba(15, 23, 42, 0.94)');
-    grad.addColorStop(1, 'rgba(9, 13, 24, 0.98)');
+    grad.addColorStop(0, 'rgba(226, 236, 248, 0.96)');
+    grad.addColorStop(0.18, 'rgba(210, 224, 240, 0.98)');
+    grad.addColorStop(1, 'rgba(194, 212, 233, 1)');
     ctx.fillStyle = grad;
     ctx.fillRect(0, benchY, this.width, this.height - benchY);
 
-    // Bench edge specular line
-    ctx.strokeStyle = 'rgba(148, 163, 184, 0.22)';
-    ctx.lineWidth = 1.5;
+    // Clean bright countertop edge highlight
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.9)';
+    ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(0, benchY);
     ctx.lineTo(this.width, benchY);
     ctx.stroke();
 
-    // Soft spotlight ellipse on bench under test tube
+    // Soft natural contact shadow on bench under test tube
     const spot = ctx.createRadialGradient(
-      this.width * 0.5, benchY + 18, 6,
-      this.width * 0.5, benchY + 18, 120
+      this.width * 0.5, benchY + 12, 6,
+      this.width * 0.5, benchY + 14, 96
     );
-    spot.addColorStop(0, 'rgba(56, 189, 248, 0.14)');
-    spot.addColorStop(1, 'rgba(56, 189, 248, 0)');
+    spot.addColorStop(0, 'rgba(30, 58, 95, 0.16)');
+    spot.addColorStop(1, 'rgba(30, 58, 95, 0)');
     ctx.fillStyle = spot;
-    ctx.fillRect(this.width * 0.5 - 140, benchY, 280, 50);
+    ctx.fillRect(this.width * 0.5 - 120, benchY, 240, 44);
   }
 
   _traceTubeOuterPath(ctx, geom) {
@@ -11030,29 +11715,29 @@ class LabStageRenderer {
   }
 
   _drawTestTubeBack(ctx, geom) {
-    // Drop shadow
+    // Soft airy drop shadow + inner borosilicate depth tint (keeps white precipitates ultra-visible!)
     ctx.save();
-    ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
-    ctx.shadowBlur = 24;
-    ctx.shadowOffsetY = 10;
+    ctx.shadowColor = 'rgba(15, 40, 80, 0.18)';
+    ctx.shadowBlur = 22;
+    ctx.shadowOffsetY = 8;
     this._traceTubeOuterPath(ctx, geom);
-    ctx.fillStyle = 'rgba(200, 226, 255, 0.065)';
+    ctx.fillStyle = 'rgba(30, 58, 95, 0.14)';
     ctx.fill();
     ctx.restore();
 
     // Subtle refraction gradient across glass back
     const glassGrad = ctx.createLinearGradient(geom.cx - geom.radius, 0, geom.cx + geom.radius, 0);
-    glassGrad.addColorStop(0, 'rgba(226, 242, 255, 0.16)');
-    glassGrad.addColorStop(0.22, 'rgba(255, 255, 255, 0.03)');
-    glassGrad.addColorStop(0.78, 'rgba(186, 230, 253, 0.04)');
-    glassGrad.addColorStop(1, 'rgba(226, 242, 255, 0.15)');
+    glassGrad.addColorStop(0, 'rgba(255, 255, 255, 0.42)');
+    glassGrad.addColorStop(0.24, 'rgba(186, 230, 253, 0.16)');
+    glassGrad.addColorStop(0.76, 'rgba(148, 197, 242, 0.18)');
+    glassGrad.addColorStop(1, 'rgba(255, 255, 255, 0.36)');
     this._traceTubeOuterPath(ctx, geom);
     ctx.fillStyle = glassGrad;
     ctx.fill();
 
     // Subtle volume graduation ticks on glass
-    ctx.strokeStyle = 'rgba(226, 238, 255, 0.22)';
-    ctx.lineWidth = 1;
+    ctx.strokeStyle = 'rgba(51, 65, 85, 0.38)';
+    ctx.lineWidth = 1.1;
     for (let i = 1; i <= 5; i++) {
       const ty = geom.bottomY - 45 - i * 32;
       if (ty < geom.topY + 28) break;
@@ -11175,13 +11860,16 @@ class LabStageRenderer {
       } else if (p.texture === 'curdy') {
         // Heavy cheese-like irregular clumps (AgCl, PbCl2)
         ctx.fillStyle = p.color;
+        ctx.strokeStyle = 'rgba(71, 85, 105, 0.34)';
+        ctx.lineWidth = 0.8;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.size * 0.72, 0, Math.PI * 2);
         ctx.arc(p.x + p.size * 0.45, p.y - p.size * 0.18, p.size * 0.54, 0, Math.PI * 2);
         ctx.arc(p.x - p.size * 0.35, p.y + p.size * 0.25, p.size * 0.52, 0, Math.PI * 2);
         ctx.fill();
+        ctx.stroke();
         // Subtle shadow underside for weighty curd look
-        ctx.fillStyle = 'rgba(148, 163, 184, 0.28)';
+        ctx.fillStyle = 'rgba(100, 116, 139, 0.32)';
         ctx.beginPath();
         ctx.arc(p.x, p.y + p.size * 0.35, p.size * 0.48, 0, Math.PI * 2);
         ctx.fill();
@@ -11194,11 +11882,14 @@ class LabStageRenderer {
       } else {
         // Crisp crystalline micro-facets (BaSO4, PbCrO4)
         ctx.fillStyle = p.color;
+        ctx.strokeStyle = 'rgba(71, 85, 105, 0.34)';
+        ctx.lineWidth = 0.75;
         ctx.translate(p.x, p.y);
         ctx.rotate(p.lobeSeed);
         ctx.fillRect(-p.size * 0.65, -p.size * 0.65, p.size * 1.3, p.size * 1.3);
+        ctx.strokeRect(-p.size * 0.65, -p.size * 0.65, p.size * 1.3, p.size * 1.3);
         // Tiny crystalline glint
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
         ctx.fillRect(-p.size * 0.3, -p.size * 0.3, p.size * 0.45, p.size * 0.45);
       }
 
@@ -11337,9 +12028,9 @@ class LabStageRenderer {
       ctx.fill();
 
       if (v.label) {
-        ctx.fillStyle = `rgba(217, 249, 157, ${Math.min(1, v.alpha * 1.15)})`;
-        ctx.strokeStyle = `rgba(15, 23, 42, ${v.alpha * 0.85})`;
-        ctx.lineWidth = 2.6;
+        ctx.fillStyle = `rgba(63, 98, 18, ${Math.min(1, v.alpha * 1.15)})`;
+        ctx.strokeStyle = `rgba(255, 255, 255, ${v.alpha * 0.92})`;
+        ctx.lineWidth = 3;
         ctx.strokeText(v.label, v.x, v.y);
         ctx.fillText(v.label, v.x, v.y);
       }
@@ -11374,9 +12065,9 @@ class LabStageRenderer {
     const right = geom.cx + geom.radius;
     const arcY = geom.bottomY - geom.radius;
 
-    // Outer glass wall rim stroke
+    // Outer glass wall rim stroke (crisp borosilicate slate-blue on bright wall)
     this._traceTubeOuterPath(ctx, geom);
-    ctx.strokeStyle = 'rgba(226, 242, 255, 0.58)';
+    ctx.strokeStyle = 'rgba(51, 78, 112, 0.68)';
     ctx.lineWidth = 2.4;
     ctx.stroke();
 
@@ -11386,22 +12077,22 @@ class LabStageRenderer {
     ctx.lineTo(left + 4, arcY);
     ctx.arc(geom.cx, arcY, geom.radius - 4, Math.PI, 0, true);
     ctx.lineTo(right - 4, geom.topY + 4);
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
-    ctx.lineWidth = 1.2;
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.55)';
+    ctx.lineWidth = 1.3;
     ctx.stroke();
 
     // Left primary glossy specular highlight streak
     const hiGrad = ctx.createLinearGradient(0, geom.topY, 0, geom.bottomY - 20);
-    hiGrad.addColorStop(0, 'rgba(255, 255, 255, 0.56)');
-    hiGrad.addColorStop(0.5, 'rgba(255, 255, 255, 0.24)');
-    hiGrad.addColorStop(1, 'rgba(255, 255, 255, 0.05)');
+    hiGrad.addColorStop(0, 'rgba(255, 255, 255, 0.82)');
+    hiGrad.addColorStop(0.5, 'rgba(255, 255, 255, 0.42)');
+    hiGrad.addColorStop(1, 'rgba(255, 255, 255, 0.10)');
     ctx.fillStyle = hiGrad;
     ctx.beginPath();
     ctx.roundRect(left + 8, geom.topY + 12, 8.5, geom.h - 46, 4);
     ctx.fill();
 
     // Right delicate rim highlight
-    ctx.fillStyle = 'rgba(224, 242, 254, 0.22)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
     ctx.beginPath();
     ctx.roundRect(right - 12, geom.topY + 18, 3.5, geom.h - 58, 2);
     ctx.fill();
@@ -11409,9 +12100,9 @@ class LabStageRenderer {
     // Rolled lip at top of test tube
     ctx.beginPath();
     ctx.ellipse(geom.cx, geom.topY, geom.radius + 3.5, 6.5, 0, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(226, 242, 255, 0.14)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.58)';
     ctx.fill();
-    ctx.strokeStyle = 'rgba(241, 248, 255, 0.72)';
+    ctx.strokeStyle = 'rgba(51, 78, 112, 0.72)';
     ctx.lineWidth = 2.2;
     ctx.stroke();
   }
@@ -11434,10 +12125,10 @@ class LabStageRenderer {
     ctx.lineTo(x + 5.5, tipY - 18);
     ctx.lineTo(x + 6, tipY - 56);
     ctx.closePath();
-    ctx.fillStyle = 'rgba(226, 242, 255, 0.28)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.58)';
     ctx.fill();
-    ctx.strokeStyle = 'rgba(241, 248, 255, 0.85)';
-    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = 'rgba(51, 78, 112, 0.78)';
+    ctx.lineWidth = 1.6;
     ctx.stroke();
 
     // Reagent liquid inside pipette tip
@@ -11508,7 +12199,7 @@ class LabStageRenderer {
     const tx = geom.cx + 12;
     ctx.save();
     ctx.globalAlpha = Math.min(1, this.gasTube.depth * 1.5);
-    ctx.strokeStyle = 'rgba(226, 242, 255, 0.8)';
+    ctx.strokeStyle = 'rgba(71, 85, 105, 0.72)';
     ctx.lineWidth = 5.5;
     ctx.beginPath();
     ctx.moveTo(tx, geom.topY);
@@ -11596,15 +12287,15 @@ class LabStageRenderer {
     const x = geom.cx + geom.radius + 18;
     const y = geom.bottomY - 64;
     ctx.save();
-    ctx.fillStyle = temp >= 80 ? 'rgba(239, 68, 68, 0.22)' : 'rgba(56, 189, 248, 0.16)';
-    ctx.strokeStyle = temp >= 80 ? 'rgba(248, 113, 113, 0.65)' : 'rgba(125, 211, 252, 0.45)';
-    ctx.lineWidth = 1.2;
+    ctx.fillStyle = temp >= 80 ? 'rgba(254, 226, 226, 0.94)' : 'rgba(224, 242, 254, 0.94)';
+    ctx.strokeStyle = temp >= 80 ? 'rgba(220, 38, 38, 0.7)' : 'rgba(2, 132, 199, 0.65)';
+    ctx.lineWidth = 1.4;
     ctx.beginPath();
     ctx.roundRect(x, y - 14, 62, 26, 13);
     ctx.fill();
     ctx.stroke();
 
-    ctx.fillStyle = temp >= 80 ? '#fca5a5' : '#bae6fd';
+    ctx.fillStyle = temp >= 80 ? '#b91c1c' : '#0369a1';
     ctx.font = '700 12px "JetBrains Mono", monospace';
     ctx.fillText(`${temp}°C`, x + 13, y + 3);
     ctx.restore();
@@ -11627,8 +12318,8 @@ class LabStageRenderer {
     ctx.save();
 
     // Label banner
-    ctx.fillStyle = 'rgba(56, 189, 248, 0.9)';
-    ctx.font = '600 14px "Noto Sans JP", sans-serif';
+    ctx.fillStyle = '#0369a1';
+    ctx.font = '700 14px "Noto Sans JP", sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText('ろ過中… ろ紙に沈殿（残渣）を残し、ろ液をビーカーへ分離', this.width * 0.5, 86);
 
@@ -11636,12 +12327,12 @@ class LabStageRenderer {
     const { r, g, b, a } = f.filtrateColor;
     const fillH = Math.min(68, f.t * 62);
     if (fillH > 2) {
-      ctx.fillStyle = `rgba(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)}, ${Math.max(0.24, a)})`;
+      ctx.fillStyle = `rgba(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)}, ${Math.max(0.28, a)})`;
       ctx.beginPath();
       ctx.roundRect(cx - beakerW * 0.5 + 4, beakerBotY - fillH - 4, beakerW - 8, fillH, [2, 2, 10, 10]);
       ctx.fill();
       // Beaker meniscus highlight
-      ctx.strokeStyle = 'rgba(255,255,255,0.6)';
+      ctx.strokeStyle = 'rgba(255,255,255,0.85)';
       ctx.lineWidth = 1.6;
       ctx.beginPath();
       ctx.moveTo(cx - beakerW * 0.5 + 5, beakerBotY - fillH - 4);
@@ -11650,7 +12341,8 @@ class LabStageRenderer {
     }
 
     // Beaker glass walls
-    ctx.strokeStyle = 'rgba(226, 242, 255, 0.72)';
+    ctx.fillStyle = 'rgba(30, 58, 95, 0.10)';
+    ctx.strokeStyle = 'rgba(51, 78, 112, 0.72)';
     ctx.lineWidth = 2.4;
     ctx.beginPath();
     ctx.moveTo(cx - beakerW * 0.5 - 4, beakerTopY);
@@ -11659,10 +12351,11 @@ class LabStageRenderer {
     ctx.lineTo(cx + beakerW * 0.5 - 10, beakerBotY);
     ctx.quadraticCurveTo(cx + beakerW * 0.5, beakerBotY, cx + beakerW * 0.5, beakerBotY - 10);
     ctx.lineTo(cx + beakerW * 0.5, beakerTopY);
+    ctx.fill();
     ctx.stroke();
 
     // Beaker specular highlight
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.28)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.65)';
     ctx.fillRect(cx - beakerW * 0.5 + 8, beakerTopY + 10, 7, beakerBotY - beakerTopY - 22);
 
     // 2. Dripping filtrate drops from funnel stem
@@ -11671,9 +12364,9 @@ class LabStageRenderer {
       ctx.moveTo(cx, d.y - 7);
       ctx.quadraticCurveTo(cx + d.r, d.y, cx, d.y + d.r);
       ctx.quadraticCurveTo(cx - d.r, d.y, cx, d.y - 7);
-      ctx.fillStyle = `rgba(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)}, ${Math.max(0.55, a)})`;
+      ctx.fillStyle = `rgba(${Math.round(r)}, ${Math.round(g)}, ${Math.round(b)}, ${Math.max(0.65, a)})`;
       ctx.fill();
-      ctx.strokeStyle = 'rgba(255,255,255,0.75)';
+      ctx.strokeStyle = 'rgba(51, 78, 112, 0.5)';
       ctx.lineWidth = 1;
       ctx.stroke();
     }
@@ -11686,10 +12379,10 @@ class LabStageRenderer {
     ctx.lineTo(cx, funnelStemY - 22);
     ctx.lineTo(cx + funnelHalfW - 6, funnelTopY - 5);
     ctx.closePath();
-    ctx.fillStyle = '#f8fafc';
+    ctx.fillStyle = '#ffffff';
     ctx.fill();
-    ctx.strokeStyle = '#cbd5e1';
-    ctx.lineWidth = 1.2;
+    ctx.strokeStyle = '#94a3b8';
+    ctx.lineWidth = 1.3;
     ctx.stroke();
 
     // Precipitate residue accumulating on filter paper
@@ -11702,10 +12395,13 @@ class LabStageRenderer {
       ctx.closePath();
       ctx.fillStyle = f.precipColor;
       ctx.fill();
+      ctx.strokeStyle = 'rgba(71, 85, 105, 0.35)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
     }
 
     // Outer glass funnel silhouette
-    ctx.strokeStyle = 'rgba(226, 242, 255, 0.85)';
+    ctx.strokeStyle = 'rgba(51, 78, 112, 0.78)';
     ctx.lineWidth = 2.4;
     ctx.beginPath();
     ctx.moveTo(cx - funnelHalfW, funnelTopY);
@@ -11722,8 +12418,8 @@ class LabStageRenderer {
       ctx.save();
       ctx.translate(cx - 88, funnelTopY - 56);
       ctx.rotate(0.75 + pourPhase * 0.42);
-      ctx.fillStyle = 'rgba(226, 242, 255, 0.14)';
-      ctx.strokeStyle = 'rgba(241, 248, 255, 0.78)';
+      ctx.fillStyle = 'rgba(30, 58, 95, 0.14)';
+      ctx.strokeStyle = 'rgba(51, 78, 112, 0.75)';
       ctx.lineWidth = 2;
       ctx.beginPath();
       ctx.roundRect(-18, -56, 36, 118, [4, 4, 18, 18]);
@@ -11939,43 +12635,43 @@ function buildReagentBottleSVG(reagent) {
     const labelText = reagent.id === 'CO2' ? 'CO₂' : 'H₂S';
     return `
       <svg class="bottle-svg" viewBox="0 0 54 68" fill="none" aria-hidden="true">
-        <path d="M27 12V6C27 4 29 3 32 3H44C47 3 49 5 49 9V22" stroke="#cbd5e1" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M27 12V6C27 4 29 3 32 3H44C47 3 49 5 49 9V22" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M21 12H33L31.5 20H22.5L21 12Z" fill="#475569"/>
         <path d="M22 20H32V27L42 40V58C42 62 39 64 35 64H19C15 64 12 62 12 58V40L22 27V20Z"
-              fill="rgba(226,242,255,0.14)" stroke="rgba(226,242,255,0.75)" stroke-width="1.8"/>
+              fill="rgba(186,230,253,0.32)" stroke="#475569" stroke-width="1.8"/>
         <path d="M14 44H40V57C40 60 38 62 35 62H19C16 62 14 60 14 57V44Z" fill="${reagent.liquidColor}"/>
-        <circle cx="24" cy="54" r="2" fill="rgba(255,255,255,0.7)"/>
-        <circle cx="30" cy="49" r="1.5" fill="rgba(255,255,255,0.65)"/>
-        <rect x="16" y="45" width="22" height="13" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="0.9"/>
+        <circle cx="24" cy="54" r="2" fill="rgba(255,255,255,0.85)"/>
+        <circle cx="30" cy="49" r="1.5" fill="rgba(255,255,255,0.8)"/>
+        <rect x="16" y="45" width="22" height="13" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
         <text x="27" y="54.5" text-anchor="middle" font-size="7.5" font-weight="700" fill="#713f12" font-family="JetBrains Mono, monospace">${labelText}</text>
-        <rect x="15" y="39" width="3" height="18" rx="1.5" fill="rgba(255,255,255,0.42)"/>
+        <rect x="15" y="39" width="3" height="18" rx="1.5" fill="rgba(255,255,255,0.7)"/>
       </svg>`;
   }
 
   const isAmber = reagent.bottleType === 'amber';
-  const bodyFill = isAmber ? 'url(#amberGrad)' : 'rgba(220, 238, 255, 0.14)';
-  const strokeCol = isAmber ? 'rgba(245, 158, 11, 0.85)' : 'rgba(226, 242, 255, 0.78)';
-  const stopperFill = isAmber ? '#78350f' : 'rgba(226, 242, 255, 0.55)';
-  const labelBorder = isAmber ? '#b45309' : '#94a3b8';
+  const bodyFill = isAmber ? 'url(#amberGrad)' : 'rgba(186, 230, 253, 0.30)';
+  const strokeCol = isAmber ? '#92400e' : '#475569';
+  const stopperFill = isAmber ? '#78350f' : '#cbd5e1';
+  const labelBorder = isAmber ? '#b45309' : '#64748b';
   const shortTxt = reagent.short || reagent.id;
 
   return `
     <svg class="bottle-svg" viewBox="0 0 54 68" fill="none" aria-hidden="true">
       <defs>
         <linearGradient id="amberGrad" x1="12" y1="22" x2="42" y2="64" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#92400e" stop-opacity="0.92"/>
-          <stop offset="50%" stop-color="#78350f" stop-opacity="0.96"/>
-          <stop offset="100%" stop-color="#451a03" stop-opacity="0.98"/>
+          <stop offset="0%" stop-color="#b45309" stop-opacity="0.92"/>
+          <stop offset="50%" stop-color="#92400e" stop-opacity="0.96"/>
+          <stop offset="100%" stop-color="#78350f" stop-opacity="0.98"/>
         </linearGradient>
       </defs>
       <path d="M20 7C20 5.5 22 4.5 27 4.5C32 4.5 34 5.5 34 7L32 14H22L20 7Z"
-            fill="${stopperFill}" stroke="${strokeCol}" stroke-width="1.3"/>
+            fill="${stopperFill}" stroke="${strokeCol}" stroke-width="1.4"/>
       <path d="M21 14H33V21L41 29V58C41 61.5 38.5 64 35 64H19C15.5 64 13 61.5 13 58V29L21 21V14Z"
             fill="${bodyFill}" stroke="${strokeCol}" stroke-width="1.8"/>
       ${!isAmber ? `<path d="M14.5 36H39.5V57.5C39.5 60 37.5 62 35 62H19C16.5 62 14.5 60 14.5 57.5V36Z" fill="${reagent.liquidColor}"/>` : ''}
-      <rect x="16.5" y="29" width="3.5" height="29" rx="1.8" fill="rgba(255,255,255,${isAmber ? '0.32' : '0.45'})"/>
-      <rect x="15" y="38" width="24" height="16" rx="2" fill="#f8fafc" stroke="${labelBorder}" stroke-width="0.9"/>
-      <line x1="17" y1="42" x2="37" y2="42" stroke="${isAmber ? '#dc2626' : '#38bdf8'}" stroke-width="1.4"/>
+      <rect x="16.5" y="29" width="3.5" height="29" rx="1.8" fill="rgba(255,255,255,${isAmber ? '0.36' : '0.72'})"/>
+      <rect x="15" y="38" width="24" height="16" rx="2" fill="#ffffff" stroke="${labelBorder}" stroke-width="1"/>
+      <line x1="17" y1="42" x2="37" y2="42" stroke="${isAmber ? '#dc2626' : '#0284c7'}" stroke-width="1.5"/>
       <text x="27" y="51" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0f172a" font-family="JetBrains Mono, monospace">${shortTxt}</text>
     </svg>`;
 }
@@ -11984,28 +12680,28 @@ function buildApparatusSVG(kind) {
   if (kind === 'H2O') {
     return `
       <svg class="bottle-svg" viewBox="0 0 54 68" fill="none" aria-hidden="true">
-        <path d="M27 14V8C27 5 30 4 34 5L44 10" stroke="#e2e8f0" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M27 14V8C27 5 30 4 34 5L44 10" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
         <rect x="20" y="14" width="14" height="7" rx="2" fill="#0284c7"/>
-        <rect x="14" y="22" width="26" height="41" rx="7" fill="rgba(224,242,254,0.22)" stroke="rgba(224,242,254,0.8)" stroke-width="1.8"/>
-        <path d="M15.5 38H38.5V56C38.5 59.5 36 61.5 32.5 61.5H21.5C18 61.5 15.5 59.5 15.5 56V38Z" fill="rgba(56,189,248,0.34)"/>
-        <text x="27" y="51" text-anchor="middle" font-size="7.5" font-weight="700" fill="#e0f2fe" font-family="JetBrains Mono, monospace">H₂O</text>
+        <rect x="14" y="22" width="26" height="41" rx="7" fill="rgba(186,230,253,0.35)" stroke="#475569" stroke-width="1.8"/>
+        <path d="M15.5 38H38.5V56C38.5 59.5 36 61.5 32.5 61.5H21.5C18 61.5 15.5 59.5 15.5 56V38Z" fill="rgba(14,165,233,0.35)"/>
+        <text x="27" y="51" text-anchor="middle" font-size="7.5" font-weight="800" fill="#0369a1" font-family="JetBrains Mono, monospace">H₂O</text>
       </svg>`;
   }
   if (kind === 'burner') {
     return `
       <svg class="bottle-svg" viewBox="0 0 54 68" fill="none" aria-hidden="true">
-        <path d="M27 6C21 14 20 22 27 28C34 22 33 14 27 6Z" fill="rgba(56,189,248,0.85)"/>
-        <path d="M27 14C24 19 24 24 27 28C30 24 30 19 27 14Z" fill="#e0f2fe"/>
-        <rect x="23" y="28" width="8" height="27" rx="1.5" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
-        <path d="M12 61C12 56 18 54 27 54C36 54 42 56 42 61H12Z" fill="#475569" stroke="#cbd5e1" stroke-width="1.2"/>
+        <path d="M27 6C21 14 20 22 27 28C34 22 33 14 27 6Z" fill="rgba(14,165,233,0.9)"/>
+        <path d="M27 14C24 19 24 24 27 28C30 24 30 19 27 14Z" fill="#bae6fd"/>
+        <rect x="23" y="28" width="8" height="27" rx="1.5" fill="#94a3b8" stroke="#475569" stroke-width="1.3"/>
+        <path d="M12 61C12 56 18 54 27 54C36 54 42 56 42 61H12Z" fill="#64748b" stroke="#334155" stroke-width="1.3"/>
       </svg>`;
   }
   if (kind === 'funnel') {
     return `
       <svg class="bottle-svg" viewBox="0 0 54 68" fill="none" aria-hidden="true">
-        <path d="M11 16H43L27 41L11 16Z" fill="#f8fafc" fill-opacity="0.92"/>
-        <path d="M8 18H46L30 43V62L24 58V43L8 18Z" fill="rgba(224,242,254,0.16)" stroke="rgba(226,242,255,0.85)" stroke-width="1.8" stroke-linejoin="round"/>
-        <circle cx="27" cy="65" r="2.2" fill="#38bdf8"/>
+        <path d="M11 16H43L27 41L11 16Z" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+        <path d="M8 18H46L30 43V62L24 58V43L8 18Z" fill="rgba(186,230,253,0.28)" stroke="#475569" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="27" cy="65" r="2.3" fill="#0284c7"/>
       </svg>`;
   }
   if (kind === 'flame') {
@@ -12014,13 +12710,13 @@ function buildApparatusSVG(kind) {
         <path d="M28 6C19 18 19 32 28 39C37 32 37 18 28 6Z" fill="url(#flameRainbow)"/>
         <defs>
           <linearGradient id="flameRainbow" x1="28" y1="6" x2="28" y2="39" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#facc15"/>
+            <stop offset="0%" stop-color="#eab308"/>
             <stop offset="50%" stop-color="#f97316"/>
-            <stop offset="100%" stop-color="#14b8a6"/>
+            <stop offset="100%" stop-color="#0d9488"/>
           </linearGradient>
         </defs>
-        <path d="M6 48L26 30" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="28" cy="28" r="3.5" stroke="#ffffff" stroke-width="1.6"/>
+        <path d="M6 48L26 30" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="28" cy="28" r="3.5" stroke="#334155" stroke-width="1.6" fill="rgba(255,255,255,0.6)"/>
         <rect x="24" y="40" width="8" height="19" fill="#64748b"/>
         <rect x="16" y="58" width="24" height="5" rx="2" fill="#475569"/>
       </svg>`;
@@ -12036,12 +12732,12 @@ function buildApparatusSVG(kind) {
       </svg>`;
   }
   const sym = kind === 'zn_plate' ? 'Zn' : 'Fe';
-  const fill = kind === 'zn_plate' ? '#cbd5e1' : '#94a3b8';
+  const fill = kind === 'zn_plate' ? '#e2e8f0' : '#cbd5e1';
   return `
     <svg class="bottle-svg" viewBox="0 0 54 68" fill="none" aria-hidden="true">
-      <rect x="18" y="10" width="18" height="48" rx="3" fill="${fill}" stroke="#f8fafc" stroke-width="1.5"/>
+      <rect x="18" y="10" width="18" height="48" rx="3" fill="${fill}" stroke="#475569" stroke-width="1.6"/>
       <rect x="18" y="38" width="18" height="20" rx="2" fill="#b45309" opacity="0.65"/>
-      <text x="27" y="29" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a" font-family="JetBrains Mono, monospace">${sym}</text>
+      <text x="27" y="29" text-anchor="middle" font-size="10" font-weight="800" fill="#0f172a" font-family="JetBrains Mono, monospace">${sym}</text>
     </svg>`;
 }
 
@@ -12075,14 +12771,14 @@ function renderTubeRack(container, tubes, activeTubeId, isBlind, onSelectTube) {
               <path d="M9 10H27V55A9 9 0 0 1 9 55Z"/>
             </clipPath>
           </defs>
-          <path d="M8 9H28V55A10 10 0 0 1 8 55Z" fill="rgba(226,242,255,0.10)" stroke="rgba(226,242,255,0.68)" stroke-width="1.6"/>
+          <path d="M8 9H28V55A10 10 0 0 1 8 55Z" fill="rgba(30,58,95,0.14)" stroke="#475569" stroke-width="1.6"/>
           <g clip-path="url(#clip-tube-${tube.id})">
             <rect x="8" y="${liqY}" width="20" height="${liqH + 8}" fill="${rgbaStr}"/>
-            <path d="M9 ${liqY} Q18 ${liqY + 3} 27 ${liqY}" stroke="rgba(255,255,255,0.6)" stroke-width="1.2" fill="none"/>
-            ${hasPrecip ? `<path d="M9 56 Q18 52 27 56 V66 H9 Z" fill="${precipColor}" opacity="0.92"/>` : ''}
+            <path d="M9 ${liqY} Q18 ${liqY + 3} 27 ${liqY}" stroke="rgba(255,255,255,0.85)" stroke-width="1.3" fill="none"/>
+            ${hasPrecip ? `<path d="M9 56 Q18 52 27 56 V66 H9 Z" fill="${precipColor}" stroke="rgba(71,85,105,0.35)" stroke-width="0.7" opacity="0.96"/>` : ''}
           </g>
-          <rect x="11" y="14" width="2.8" height="36" rx="1.4" fill="rgba(255,255,255,0.42)"/>
-          <ellipse cx="18" cy="9" rx="11" ry="2.2" fill="rgba(226,242,255,0.22)" stroke="rgba(241,248,255,0.78)" stroke-width="1.3"/>
+          <rect x="11" y="14" width="2.8" height="36" rx="1.4" fill="rgba(255,255,255,0.72)"/>
+          <ellipse cx="18" cy="9" rx="11" ry="2.2" fill="rgba(255,255,255,0.65)" stroke="#475569" stroke-width="1.3"/>
         </svg>
       </div>
       <div class="rack-tube-label">
@@ -12613,55 +13309,113 @@ class IonSeparatorApp {
         ${reagent.supportsExcess ? `<span class="excess-tag excess-trigger" data-excess-for="${reagent.id}" title="タップで一気に過剰量まで滴下！">過剰⚡</span>` : ''}
       `;
 
-      // Direct tap on the "過剰⚡" badge -> instant excess burst!
+      // Scroll-safe tap on the "過剰⚡" badge -> instant excess burst (never fires on swipe/scroll!)
       const excessBadge = btn.querySelector('.excess-trigger');
       if (excessBadge) {
+        let exActive = false;
+        let exStartX = 0;
+        let exStartY = 0;
         excessBadge.addEventListener('pointerdown', (e) => {
-          e.preventDefault();
+          if (e.button !== undefined && e.button !== 0) return;
           e.stopPropagation();
+          exActive = true;
+          exStartX = e.clientX;
+          exStartY = e.clientY;
+        });
+        excessBadge.addEventListener('pointermove', (e) => {
+          if (!exActive) return;
+          if (Math.hypot(e.clientX - exStartX, e.clientY - exStartY) > 8) {
+            exActive = false;
+          }
+        });
+        excessBadge.addEventListener('pointercancel', () => { exActive = false; });
+        excessBadge.addEventListener('pointerleave', () => { exActive = false; });
+        excessBadge.addEventListener('pointerup', (e) => {
+          e.stopPropagation();
+          if (!exActive) return;
+          exActive = false;
           if (this.currentStage.mode === 'unlabeled') return;
           this.audio.ensureContext();
           this.audio.playGlassClink('bottle');
           this.dispenseExcessBurst(reagent);
         });
+        excessBadge.addEventListener('contextmenu', (e) => e.preventDefault());
       }
 
-      const startHold = (e) => {
-        e.preventDefault();
+      // Scroll-safe tap & 0.35s hold on reagent bottle:
+      // - Swiping horizontally/vertically (>8px or pointercancel) scrolls cleanly with ZERO drops!
+      // - Quick tap (<350ms, <=8px move) dispenses 1 drop on pointerup.
+      // - Stationary hold (350ms, <=8px move) dispenses excess burst or continuous drops.
+      let pressActive = false;
+      let startX = 0;
+      let startY = 0;
+      let holdTriggered = false;
+
+      const cancelPress = () => {
+        pressActive = false;
+        this.stopHold();
+      };
+
+      btn.addEventListener('pointerdown', (e) => {
+        if (e.button !== undefined && e.button !== 0) return;
         if (this.currentStage.mode === 'unlabeled') return;
-        this.audio.ensureContext();
-        this.audio.playGlassClink('bottle');
-
-        if (reagent.id === 'H2S' || reagent.id === 'CO2') {
-          this.handleGasBubble(reagent.id);
-          return;
-        }
-
-        this.dispenseLiquidDrop(reagent);
+        pressActive = true;
+        holdTriggered = false;
+        startX = e.clientX;
+        startY = e.clientY;
 
         this.stopHold();
         this.holdReagent = reagent;
-        if (reagent.supportsExcess) {
-          // Hold 0.35s -> smoothly jump straight to excess!
-          this.holdTimer = window.setTimeout(() => {
-            if (!this.holdReagent) return;
-            this.dispenseExcessBurst(this.holdReagent, true);
-            this.stopHold();
-          }, 350);
-        } else {
-          this.holdTimer = window.setTimeout(() => {
-            this.holdInterval = window.setInterval(() => {
-              if (!this.holdReagent) return;
-              this.dispenseLiquidDrop(this.holdReagent, true);
-            }, 240);
-          }, 350);
-        }
-      };
+        this.holdTimer = window.setTimeout(() => {
+          if (!pressActive || !this.holdReagent) return;
+          holdTriggered = true;
+          this.audio.ensureContext();
+          this.audio.playGlassClink('bottle');
 
-      btn.addEventListener('pointerdown', startHold);
-      btn.addEventListener('pointerup', () => this.stopHold());
-      btn.addEventListener('pointerleave', () => this.stopHold());
-      btn.addEventListener('pointercancel', () => this.stopHold());
+          if (reagent.id === 'H2S' || reagent.id === 'CO2') {
+            this.handleGasBubble(reagent.id);
+            this.stopHold();
+            return;
+          }
+
+          if (reagent.supportsExcess) {
+            this.dispenseExcessBurst(reagent, false);
+            this.stopHold();
+          } else {
+            this.dispenseLiquidDrop(reagent);
+            this.holdInterval = window.setInterval(() => {
+              if (!pressActive || !this.holdReagent) return;
+              this.dispenseLiquidDrop(reagent, true);
+            }, 240);
+          }
+        }, 350);
+      });
+
+      btn.addEventListener('pointermove', (e) => {
+        if (!pressActive) return;
+        if (Math.hypot(e.clientX - startX, e.clientY - startY) > 8) {
+          cancelPress();
+        }
+      });
+
+      btn.addEventListener('pointercancel', cancelPress);
+      btn.addEventListener('pointerleave', cancelPress);
+
+      btn.addEventListener('pointerup', () => {
+        const wasTap = pressActive && !holdTriggered;
+        cancelPress();
+        if (!wasTap || this.currentStage.mode === 'unlabeled') return;
+
+        this.audio.ensureContext();
+        this.audio.playGlassClink('bottle');
+        if (reagent.id === 'H2S' || reagent.id === 'CO2') {
+          this.handleGasBubble(reagent.id);
+        } else {
+          this.dispenseLiquidDrop(reagent);
+        }
+      });
+
+      btn.addEventListener('contextmenu', (e) => e.preventDefault());
 
       const targetGrid = reagent.category === 'basic'
         ? this.dom.reagentGridBasic
